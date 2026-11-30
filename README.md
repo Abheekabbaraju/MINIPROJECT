@@ -374,7 +374,8 @@ Create the directory `docs/images/` and place the selected screenshots in it usi
 
 The recording is classified as bonafide, and all calibrated reliability checks pass.
 
-![Likely Bonafide result](docs/images/likely_bonafide_result.png)
+<img width="1920" height="1200" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/882c94f4-8dc9-4e58-bb38-0d9e08f01938" />
+
 
 Example result:
 
@@ -392,7 +393,8 @@ Example result:
 
 The recording is classified as spoof, and all calibrated reliability checks pass.
 
-![Likely Spoof result](docs/images/likely_spoof_result.png)
+<img width="1920" height="1200" alt="Screenshot (48)" src="https://github.com/user-attachments/assets/64ad7396-f592-4e11-8101-4aa399aec33d" />
+
 
 Example result:
 
@@ -410,7 +412,8 @@ Example result:
 
 The classifier produces a high raw spoof probability, but the reliability layer rejects the recording because it is outside the calibrated feature domain.
 
-![Uncertain result](docs/images/uncertain_result.png)
+<img width="1920" height="1200" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/3513b3ae-111e-48d7-9dc4-5f76d6477f2b" />
+
 
 Example result:
 
